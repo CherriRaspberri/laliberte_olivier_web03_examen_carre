@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examen - Carré</title>
+
+  <!--Imports-->
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+  <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+
+  <!--Local files-->
+  <link rel="stylesheet" href="./src/css/styles.css">
+  <script src="./src/js/scripts.js"></script>
+</head>
+
+<!--Body :
+  - line height : 1
+  - text-align : center
+-->
+<body class="text-center lh-1">
+  <!--Container pour les cartes-->
+  <div class="container">
+    <!--5 colonnes pour les 5 cartes-->
+    <div class="row g-1">
+      <!--Carte 01-->
+      <div class="col" id="carte-01">
+        <!--Dos de carte-->
+        <div class="back d-none bg-light rounded-4 p-2" id="carte-01-dos">
+          <img src="./assets/images/back.png" class="w-100">
+        </div>
+        <!--Devant de carte-->
+        <div class="carte bg-light text-danger rounded-4 pt-2 pb-2" id="carte-01-front">
+          <div class="d-flex flex-column">
+            A
+            <i class="bi-suit-diamond-fill"></i>
+          </div>
+
+          <div class="fs-1 d-flex align-items-center justify-content-center">
+            <i class="bi-suit-diamond-fill"></i>
+          </div>
+
+          <div class="flip d-flex flex-column">
+            A
+            <i class="bi-suit-diamond-fill"></i>
+          </div>
+        </div>
+      </div>
+
+      <!--Carte 02-->
+      <div class="col" id="carte-02">
+        <!--Dos de carte-->
+        <div class="back d-none bg-light rounded-4 p-2" id="carte-02-dos">
+          <img src="./assets/images/back.png" class="w-100">
+        </div>
+        <!--Devant de carte-->
+        <div class="carte bg-light text-danger rounded-4 pt-2 pb-2" id="carte-02-front">
+          <div class="d-flex flex-column">
+            A
+            <i class="bi-suit-heart-fill"></i>
+          </div>
+
+          <div class="fs-1 d-flex align-items-center justify-content-center">
+            <i class="bi-suit-heart-fill"></i>
+          </div>
+
+          <div class="flip d-flex flex-column">
+            A
+            <i class="bi-suit-heart-fill"></i>
+          </div>
+        </div>
+      </div>
+
+      <!--Carte 03-->
+      <div class="col" id="carte-03"> 
+        <!--Dos de carte-->
+        <div class="back d-none bg-light rounded-4 p-2" id="carte-03-dos">
+          <img src="./assets/images/back.png" class="w-100">
+        </div>
+        <!--Devant de carte-->
+        <div class="carte bg-light text-dark rounded-4 pt-2 pb-2" id="carte-03-front">
+          <div class="d-flex flex-column">
+            A
+            <i class="bi-suit-club-fill"></i>
+          </div>
+
+          <div class="fs-1 d-flex align-items-center justify-content-center">
+            <i class="bi-suit-club-fill"></i>
+          </div>
+
+          <div class="flip d-flex flex-column">
+            A
+            <i class="bi-suit-club-fill"></i>
+          </div>
+        </div>
+      </div>
+
+      <!--Carte 04-->
+      <div class="col" id="carte-04">
+        <!--Dos de carte-->
+        <div class="back d-none bg-light rounded-4 p-2" id="carte-04-dos">
+          <img src="./assets/images/back.png" class="w-100">
+        </div>
+        <!--Devant de carte-->
+        <div class="carte bg-light text-dark rounded-4 pt-2 pb-2" id="carte-04-front">
+          <div class="d-flex flex-column">
+            A
+            <i class="bi-suit-spade-fill"></i>
+          </div>
+
+          <div class="fs-1 d-flex align-items-center justify-content-center">
+            <i class="bi-suit-spade-fill"></i>
+          </div>
+
+          <div class="flip d-flex flex-column">
+            A
+            <i class="bi-suit-spade-fill"></i>
+          </div>
+        </div>
+      </div>
+
+      <!--Carte 05-->
+      <div class="col" id="carte-05">
+        <!--Dos de carte-->
+        <div class="back d-none bg-light rounded-4 p-2" id="carte-05-dos"> 
+          <img src="./assets/images/back.png" class="w-100">
+        </div>
+        <!--Devant de carte-->
+        <div class="carte bg-light text-dark rounded-4 pt-2 pb-2" id="carte-05-front">
+          <div class="d-flex flex-column">
+            2
+            <i class="bi-suit-spade-fill"></i>
+          </div>
+
+          <div class="fs-2 d-flex flex-column align-items-center justify-content-around">
+            <i class="bi-suit-spade-fill"></i>
+            <i class="bi-suit-spade-fill flip"></i>
+          </div>
+
+          <div class="flip d-flex flex-column">
+            2
+            <i class="bi-suit-spade-fill"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
